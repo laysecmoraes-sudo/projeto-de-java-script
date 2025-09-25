@@ -1,0 +1,79 @@
+* { /* para evitar discrepâncias entre navegadores. o (*) representa a aplicabilidade a todo o código*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif; /*colado direto do google fonts*/
+    outline: none;
+}
+
+
+
+body{
+    background: url("./img/empresa.png"); /*imagem de fundo da página*/
+    background-size: cover;       /* Estende a imagem para cobrir todo o elemento */
+
+}
+
+
+
+.container { /*caixa de dialogo na página que esta conectada ao html pela div class: container */
+    background-color: rgba(190, 72, 22, 0.384); /*cor da caixa de dialogo*/
+    width: 500px; /*largura*/
+    border-radius: 10px; /*bordas*/
+    padding: 30px; /* espaçamento interno*/
+    /*margin-left: auto; /*centralizar a caixa*/
+   /* margin-right: auto; /*centralizar a caixa*/
+    /*margin-top: 100px /*topo*/
+    margin: 100px auto 0;
+    
+}
+.input-task {
+    border:none; /*sem borda*/
+    border-radius: 10px; /*bordas arredondadas*/
+    width: 350px;/*largura*/
+    height: 40px;
+    padding-left: 10px;
+
+}
+
+.button-add-task {
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    background-color: orange;
+    color: blue;
+    font-size: 10px;
+    padding: 0 15px;
+    float: right;
+    cursor: pointer; /*cursor do mouse*/
+    font-weight: 700;
+
+}
+
+.button-add-task:hover{
+    opacity: 0.8; /*quando o ponteiro passar pelo botão, este ficará mais transparente*/
+}
+
+.button-add-task:active{ /*quando o ponteiro clicar no botão ficará mais transparente*/
+    opacity: 0.6;
+}
+.list-tasks{
+    margin-top: 30px;
+    width: 100%;
+    list-style: none;
+}
+
+.task {
+    background-color: aliceblue;
+    box-shadow: 1px 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+
+}
+img {
+    height: 25px; /*tamanho da imagem*/
+}
